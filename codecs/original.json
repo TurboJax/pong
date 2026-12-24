@@ -1,5 +1,5 @@
 {
-    "$schema": "https://raw.githubusercontent.com/TurboJax/pong/refs/heads/main/schemas/codec.json",
+    "$schema": "../schemas/codec.json",
     "characters": {
         "a": "pong",
         "b": "p ong",

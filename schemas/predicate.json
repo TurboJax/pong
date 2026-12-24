@@ -25,7 +25,7 @@
             "$ref": "#"
         },
         "position": {
-            "$ref": "https://raw.githubusercontent.com/TurboJax/pong/refs/heads/main/schemas/position.json",
+            "$ref": "./position.json",
             "description": "The position of the pong code to target"
         },
         "text": {

@@ -12,18 +12,18 @@
             "properties": {
                 "decode_if": {
                     "$comment": "Predicate that will determine if this pong code represents a capitalized character",
-                    "$ref": "https://raw.githubusercontent.com/TurboJax/pong/refs/heads/main/schemas/predicate.json"
+                    "$ref": "./predicate.json"
                 },
                 "operation": {
                     "$comment": "The operation(s) to run to convert the lowercase letter's pong code to one that represents the uppercase pong code.  They will be inverted when decoding an uppercase pong code",
                     "anyOf": [
                         {
-                            "$ref": "https://raw.githubusercontent.com/TurboJax/pong/refs/heads/main/schemas/operation.json"
+                            "$ref": "./operation.json"
                         },
                         {
                             "type": "array",
                             "items": {
-                                "$ref": "https://raw.githubusercontent.com/TurboJax/pong/refs/heads/main/schemas/operation.json"
+                                "$ref": "./operation.json"
                             }
                         }
                     ]
