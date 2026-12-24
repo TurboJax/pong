@@ -1,0 +1,43 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "https://raw.githubusercontent.com/TurboJax/pong/refs/heads/main/schemas/codec.json",
+    "title": "Pong Codec",
+    "description": "The format for a codec that converts letters to pong codes.",
+    "type": "object",
+    "required": ["characters"],
+    "properties": {
+        "caps": {
+            "type": "object",
+            "required": ["decode_if", "operation"],
+            "properties": {
+                "decode_if": {
+                    "$comment": "Predicate that will determine if this pong code represents a capitalized character",
+                    "$ref": "https://raw.githubusercontent.com/TurboJax/pong/refs/heads/main/schemas/predicate.json"
+                },
+                "operation": {
+                    "$comment": "The operation(s) to run to convert the lowercase letter's pong code to one that represents the uppercase pong code.  They will be inverted when decoding an uppercase pong code",
+                    "anyOf": [
+                        {
+                            "$ref": "https://raw.githubusercontent.com/TurboJax/pong/refs/heads/main/schemas/operation.json"
+                        },
+                        {
+                            "type": "array",
+                            "items": {
+                                "$ref": "https://raw.githubusercontent.com/TurboJax/pong/refs/heads/main/schemas/operation.json"
+                            }
+                        }
+                    ]
+                }
+            }
+        },
+        "characters": {
+            "type": "object",
+            "additionalProperties": false,
+            "patternProperties": {
+                "^.$": {
+                    "type": "string"
+                }
+            }
+        }
+    }
+}

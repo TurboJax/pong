@@ -1,0 +1,82 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "https://raw.githubusercontent.com/TurboJax/pong/refs/heads/main/schemas/predicate.json",
+    "title": "Pong Code Predicate",
+    "description": "The format for an predicate to use to compare a pong code.",
+    "type": "object",
+    "required": ["type"],
+    "additionalProperties": false,
+    "properties": {
+        "type": {
+            "type": "string",
+            "enum": [
+                "all_of",
+                "any_of",
+                "not",
+                "is_capitalized",
+                "text_matches"
+            ]
+        },
+        "children": {
+            "type": "array",
+            "items": {"$ref": "#"}
+        },
+        "child": {
+            "$ref": "#"
+        },
+        "position": {
+            "$ref": "https://raw.githubusercontent.com/TurboJax/pong/refs/heads/main/schemas/position.json",
+            "description": "The position of the pong code to target"
+        },
+        "text": {
+            "type": "string",
+            "description": "The text to compare"
+        }
+    },
+    "anyOf": [
+        {
+            "properties": {
+                "type": {"const": "all_of"},
+                "child": false,
+                "position": false,
+                "text": false
+            },
+            "required": ["children"]
+        },
+        {
+            "properties": {
+                "type": {"const": "any_of"},
+                "child": false,
+                "position": false,
+                "text": false
+            },
+            "required": ["children"]
+        },
+        {
+            "properties": {
+                "type": {"const": "not"},
+                "children": false,
+                "position": false,
+                "text": false
+            },
+            "required": ["child"]
+        },
+        {
+            "properties": {
+                "type": {"const": "is_capitalized"},
+                "children": false,
+                "child": false,
+                "text": false
+            },
+            "required": ["position"]
+        },
+        {
+            "properties": {
+                "type": {"const": "text_matches"},
+                "children": false,
+                "child": false
+            },
+            "required": ["position", "text"]
+        }
+    ]
+}
