@@ -58,7 +58,7 @@ These are the proposed predicates:
   `text`: The text to check for
 
 # Extra Notes
-Leftover pong codes from jax's format:
+Leftover pong codes from truepong:
 - P0Ng
 - P0NG
 - Pᴏng
