@@ -1,0 +1,41 @@
+{
+    "$schema": "https://raw.githubusercontent.com/TurboJax/pong/refs/heads/main/schemas/codec.json",
+    "caps": {
+        "decode_if": {
+            "type": "is_capitalized",
+            "position": 0
+        },
+        "operation": {
+            "type": "capitalize_letter",
+            "position": 0
+        }
+    },
+    "characters": {
+        "a": "pong",
+        "b": "poong",
+        "c": "pooong",
+        "d": "poooong",
+        "e": "pooooong",
+        "f": "poooooong",
+        "g": "pooooooong",
+        "h": "poooooooong",
+        "i": "pooooooooong",
+        "j": "poooooooooong",
+        "k": "pooooooooooong",
+        "l": "poooooooooooong",
+        "m": "pooooooooooooong",
+        "n": "poooooooooooooong",
+        "o": "pooooooooooooooong",
+        "p": "poooooooooooooooong",
+        "q": "pooooooooooooooooong",
+        "r": "poooooooooooooooooong",
+        "s": "pooooooooooooooooooong",
+        "t": "poooooooooooooooooooong",
+        "u": "pooooooooooooooooooooong",
+        "v": "poooooooooooooooooooooong",
+        "w": "pooooooooooooooooooooooong",
+        "x": "poooooooooooooooooooooooong",
+        "y": "pooooooooooooooooooooooooong",
+        "z": "poooooooooooooooooooooooooong"
+    }
+}

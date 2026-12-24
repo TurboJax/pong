@@ -1,0 +1,31 @@
+{
+    "$schema": "https://raw.githubusercontent.com/TurboJax/pong/refs/heads/main/schemas/codec.json",
+    "characters": {
+        "a": "pong",
+        "b": "ponG",
+        "c": "poNg",
+        "d": "poNG",
+        "e": "pOng",
+        "f": "pOnG",
+        "g": "pONg",
+        "h": "pONG",
+        "i": "p0ng",
+        "j": "p0nG",
+        "k": "p0Ng",
+        "l": "p0NG",
+        "m": "pᴏng",
+        "n": "pᴏnG",
+        "o": "pᴏNg",
+        "p": "pᴏNG",
+        "q": "Pong",
+        "r": "PonG",
+        "s": "PoNg",
+        "t": "PoNG",
+        "u": "POng",
+        "v": "POnG",
+        "w": "PONg",
+        "x": "PONG",
+        "y": "P0ng",
+        "z": "P0nG"
+    }
+}
